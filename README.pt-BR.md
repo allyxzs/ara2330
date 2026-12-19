@@ -14,7 +14,9 @@ Encontre entrada, acesso às plataformas e rotas de transferência.
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2330/actions).
 
